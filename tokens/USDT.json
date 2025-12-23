@@ -1,0 +1,9 @@
+{
+  "address": "TGU5DVBezcb1V9zDGDh37DxfS7kcmETWFg",
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 6,
+  "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+  "website": "https://tether.to",
+  "description": "USD Pegged Stablecoin on TRON"
+}
